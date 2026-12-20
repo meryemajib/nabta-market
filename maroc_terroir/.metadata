@@ -1,0 +1,4 @@
+version:
+  revision: source-only
+  channel: stable
+project_type: app
